@@ -1,0 +1,1 @@
+import dotenv from 'dotenv'; export function loadConfig(){ dotenv.config(); }
